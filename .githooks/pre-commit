@@ -1,0 +1,6 @@
+#!/bin/sh
+# 公開前の点検。有効にするには、写しごとに1回: git config core.hooksPath .githooks
+for py in python3 python py; do
+  if "$py" -c "" >/dev/null 2>&1; then exec "$py" .githooks/check_public.py --staged; fi
+done
+echo "Python が見つからないため、公開前の点検を飛ばしました(GitHub 側の点検は動きます)。" >&2

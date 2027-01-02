@@ -2,3 +2,6 @@
 __pycache__/
 output/
 data/*.json
+
+# 公開前の点検(.githooks/check_public.py)で使う、非公開の言葉の一覧
+*private-words*

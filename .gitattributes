@@ -1,0 +1,2 @@
+# Windows でも動くよう、改行を固定する
+.githooks/* text eol=lf
